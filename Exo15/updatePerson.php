@@ -6,7 +6,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $id = isset($_POST['valId']) ? intval($_POST['valId']) :0;
     $nom = isset($_POST['valNom']) ? trim($_POST['valNom']) : '';
     $prenom = isset($_POST['valPrenom']) ? trim($_POST['valPrenom']) : '';
-    $points = isset($_POST['valPoints']) ? (int) $_POST['valPoints'] : 0;
+    $points = isset($_POST['valPoints']) ? (float) $_POST['valPoints'] : 0;
 
     // mise a jour de la base uniquement si le nom et le prénom sont renseignés
     if ($nom !== '' && $prenom !== '' && $id > 0) {
@@ -33,7 +33,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             "id" => $id,
         ]);
     }
-    
 }
 
 // Redirection vers index.php après la mise à jour

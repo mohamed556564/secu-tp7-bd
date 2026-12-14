@@ -26,7 +26,7 @@
                 </div>
                 <div class="form_group">
                     <label for="form_points">Points:</label>
-                    <input type="number" id="form_points" name="valPoints" required>
+                    <input type="float" id="form_points" name="valPoints" required>
                 </div>
                 <div id="container_btn">
                     <!-- Bouton de soumission du formulaire vers updatePerson.php (voir slides 90-93) -->

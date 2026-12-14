@@ -48,7 +48,7 @@ $totalPoints = 0;
                 <?php
                 // Génération des lignes du tableau avec foreach et echo (voir slides 25-28, 61, 69)
                 foreach ($persons as $row) {
-                    $totalPoints += (int) $row['points'];
+                    $totalPoints += (float) $row['points'];
                     echo "<tr>";
                     echo "<td class='col_number'>".$row['id']."</td>";
                     echo "<td class='col_text'>".htmlspecialchars($row['nom'])."</td>";
